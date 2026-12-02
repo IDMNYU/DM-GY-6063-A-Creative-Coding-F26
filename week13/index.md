@@ -12,6 +12,7 @@
 
 ### Assignment
 - Work on your final project!
+- For next week, bring in a beta of your project that you can demo in class. You should have a version that has the core functionality.  
 
 ### Code from this week
 - [Week 13 code demoed in class](https://github.com/shfitz/code-for-dm-gy-6063/tree/main/Week13)
