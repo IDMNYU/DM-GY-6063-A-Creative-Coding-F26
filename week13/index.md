@@ -3,13 +3,12 @@
 - Generating text with LLMs via APIs
 
 ### Review
-- [Programming Computers](https://idmp5.github.io/intro/programming/)
-- [The browser and javascript](https://idmp5.github.io/intro/javascript/)
-- [setting up an IDE](https://idmp5.github.io/intro/ide/)
-- [Git and GitHub](https://idmp5.github.io/intro/git/)
+- [Tranformers](https://idmp5.github.io/ai/transformers/)
+- [Gradio](https://idmp5.github.io/ai/gradio/)
+- [Gemini](https://idmp5.github.io/ai/gemini/)
 
 ### Assignment
-- **Assignment**: Working with models
+- Work on your final project!
 
 ### This week's LLM
 - [IDM Creative Coding Week 13]()
